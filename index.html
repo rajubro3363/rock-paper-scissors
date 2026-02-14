@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Rock Paper Scissors Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Rock Paper Scissors Game 🎮</h1>
+
+    <div class="scoreboard">
+        <h2>You: <span id="userScore">0</span></h2>
+        <h2>Computer: <span id="computerScore">0</span></h2>
+    </div>
+
+    <div class="choices">
+        <img src="rock.jpeg" alt="Rock" onclick="playGame('rock')">
+        <img src="paper.jpeg" alt="Paper" onclick="playGame('paper')">
+        <img src="scissors.jpeg" alt="Scissors" onclick="playGame('scissors')">
+    </div>
+
+    <h2 id="result">Choose one to start the game!</h2>
+
+    <button onclick="resetGame()">Restart Game 🔄</button>
+
+    <!-- Sound Effects -->
+    <audio id="winSound" src="https://www.soundjay.com/buttons/sounds/button-4.mp3"></audio>
+    <audio id="loseSound" src="https://www.soundjay.com/buttons/sounds/button-10.mp3"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
